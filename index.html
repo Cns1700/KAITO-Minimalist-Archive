@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAITO Dedicated Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="hub-container">
+        
+        <header class="hub-header">
+            <h1>KAITO // ARCHIVE</h1>
+            <p>Curated Illustration & Module Filter Hub</p>
+            
+            <nav class="filter-deck">
+                <button class="filter-btn active" data-target="all">ALL ART</button>
+                <button class="filter-btn" data-target="official">OFFICIAL</button>
+                <button class="filter-btn" data-target="fanart">FAN ART</button>
+            </nav>
+        </header>
+
+        <section class="portfolio-grid">
+            
+            <article class="portfolio-card" data-category="official">
+                <div class="card-image-slot">
+                    <img src="KAITO-images/KAITO_SP(V4).jpg" alt="KAITO V4 Illustration">
+                </div>
+                <div class="card-details">
+                    <span class="category-tag">Official Media</span>
+                    <h3>Crypton Future Media V4</h3>
+                    <p>Credit: iXima</p>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="fanart">
+                <div class="card-image-slot">
+                    <img src="KAITO-images/vampire-kaito.jpg" alt="KAITO Vampire Illustration">
+                </div>
+                <div class="card-details">
+                    <span class="category-tag">Fan Illustration</span>
+                    <h3>KAITO Vampire (DECO*27)</h3>
+                    <p>Credit: naomi_(lnnm18786858)</p>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="official">
+                <div class="card-image-slot">
+                    <img src="KAITO-images/Kaito-cendrillon-PD.jpg" alt="KAITO Cendrillon Project Diva Module">
+                </div>
+                <div class="card-details">
+                    <span class="category-tag">Official Media</span>
+                    <h3>Cendrillon - KAITO's Prince Blanc Module</h3>
+                    <p>Credit: Kazenou (Illustrator) & SEGA (Rendering)</p>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="fanart">
+                <div class="card-image-slot">
+                    <img src="KAITO-images/kaito-snow-beileimao.jpg" alt="KAITO Diamond Dust Illustration">
+                </div>
+                <div class="card-details">
+                    <span class="category-tag">Fan Illustration</span>
+                    <h3>Diamond Dust</h3>
+                    <p>Credit: beileimao</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Full View Showcase">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
